@@ -50,6 +50,7 @@ export const STUDIO_CONFIG = {
   legal: {
     privacyPolicyUrl: './privacy-policy.html',
     termsOfServiceUrl: './terms-of-service.html',
+    accountDeletionUrl: './account-deletion.html',
     gamePrivacyTemplateUrl: './game-privacy-template.html',
     effectiveDate: '[Insert Effective Date]',
     lastUpdatedDate: '[Insert Last Updated Date]',

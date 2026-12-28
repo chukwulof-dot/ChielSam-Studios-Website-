@@ -82,6 +82,14 @@ export function Footer() {
               </li>
               <li>
                 <a
+                  href={STUDIO_CONFIG.legal.accountDeletionUrl}
+                  className="hover:text-[#F4F4F6] transition-colors"
+                >
+                  Account Deletion
+                </a>
+              </li>
+              <li>
+                <a
                   href={STUDIO_CONFIG.legal.gamePrivacyTemplateUrl}
                   className="hover:text-[#F4F4F6] transition-colors"
                 >

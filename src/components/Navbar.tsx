@@ -31,6 +31,7 @@ const DROPDOWN_OPTIONS: NavOption[] = [
   { label: 'CONTACT US', href: '#/contact', match: '/contact', group: 'primary' },
   { label: 'PRIVACY POLICY', href: STUDIO_CONFIG.legal.privacyPolicyUrl, group: 'legal' },
   { label: 'TERMS OF SERVICE', href: STUDIO_CONFIG.legal.termsOfServiceUrl, group: 'legal' },
+  { label: 'ACCOUNT DELETION', href: `${import.meta.env.BASE_URL}account-deletion.html`, group: 'legal' },
 ];
 
 export function Navbar({ currentPath }: NavbarProps) {

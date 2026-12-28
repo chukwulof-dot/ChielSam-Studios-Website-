@@ -1,0 +1,1135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Account Deletion – ChielSam Studios</title>
+    <meta
+      name="description"
+      content="Official Google Play account deletion request form, instructions, and data retention disclosure for BC by CHIELSAM STUDIOS. Publicly accessible without login or app installation."
+    />
+    <meta property="og:title" content="Account Deletion – ChielSam Studios" />
+    <meta
+      property="og:description"
+      content="Submit a BC account deletion request to CHIELSAM STUDIOS via WhatsApp and review data deletion and retention disclosures."
+    />
+    <meta property="og:type" content="article" />
+    <meta name="theme-color" content="#070709" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #070709;
+        --surface: #111116;
+        --surface-alt: #16161d;
+        --border: #26262f;
+        --border-strong: #343440;
+        --text: #f4f4f6;
+        --muted: #a4a4b0;
+        --dim: #767684;
+        --crimson: #c8102e;
+        --crimson-hover: #e01a3c;
+        --error: #ff6b81;
+      }
+      *, *::before, *::after { box-sizing: border-box; }
+      html { scroll-behavior: smooth; background: var(--bg); color: var(--text); }
+      body {
+        margin: 0;
+        font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.72;
+        font-size: 16px;
+        -webkit-font-smoothing: antialiased;
+      }
+      a { color: #f4f4f6; text-decoration-color: rgba(200, 16, 46, 0.7); text-underline-offset: 4px; }
+      a:hover { color: #ff6b81; }
+      a:focus-visible,
+      button:focus-visible,
+      input:focus-visible,
+      select:focus-visible,
+      textarea:focus-visible {
+        outline: 2px solid var(--crimson);
+        outline-offset: 2px;
+      }
+      .header {
+        position: sticky;
+        top: 0;
+        z-index: 40;
+        background: rgba(7, 7, 9, 0.94);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid var(--border);
+      }
+      .header-inner {
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 0 24px;
+        height: 64px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+      }
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        font-family: "Barlow Condensed", sans-serif;
+        font-weight: 700;
+        font-size: 22px;
+        letter-spacing: 0.08em;
+        text-decoration: none;
+        color: var(--text);
+        white-space: nowrap;
+      }
+      .brand-mark { width: 24px; height: 24px; flex-shrink: 0; }
+      .nav { display: flex; align-items: center; gap: 22px; font-size: 14px; }
+      .nav a { text-decoration: none; color: var(--muted); white-space: nowrap; }
+      .nav a:hover, .nav a[aria-current="page"] { color: var(--text); }
+      .nav .cta {
+        padding: 8px 16px;
+        background: var(--crimson);
+        color: #fff;
+        font-weight: 600;
+        font-size: 13px;
+        letter-spacing: 0.03em;
+      }
+      .nav .cta:hover { background: var(--crimson-hover); color: #fff; }
+      .hero {
+        border-bottom: 1px solid var(--border);
+        background:
+          radial-gradient(ellipse 65% 70% at 50% 0%, rgba(200, 16, 46, 0.16), transparent 72%),
+          var(--bg);
+        padding: 56px 24px 44px;
+      }
+      .hero-inner { max-width: 1180px; margin: 0 auto; }
+      .back-link {
+        display: inline-block;
+        margin-bottom: 18px;
+        font-size: 13.5px;
+        color: var(--muted);
+        text-decoration: none;
+      }
+      .back-link:hover { color: var(--text); }
+      .eyebrow {
+        font-size: 13px;
+        color: var(--muted);
+        letter-spacing: 0.04em;
+        margin: 0 0 12px;
+      }
+      h1 {
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: clamp(2.4rem, 5vw, 4rem);
+        font-weight: 700;
+        line-height: 1.02;
+        letter-spacing: 0.015em;
+        margin: 0 0 16px;
+      }
+      .subtitle {
+        max-width: 740px;
+        color: var(--muted);
+        margin: 0 0 28px;
+        font-size: 17px;
+      }
+      .meta-strip {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 16px;
+        padding-top: 22px;
+        border-top: 1px solid var(--border);
+        font-size: 13px;
+      }
+      .meta-label { color: var(--dim); margin-bottom: 4px; display: block; }
+      .meta-value {
+        font-family: "IBM Plex Mono", monospace;
+        color: var(--text);
+        font-size: 13px;
+      }
+      .layout {
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 48px 24px 88px;
+        display: grid;
+        grid-template-columns: 270px minmax(0, 1fr);
+        gap: 56px;
+        align-items: start;
+      }
+      .toc {
+        position: sticky;
+        top: 88px;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        padding: 20px;
+      }
+      .toc h2 {
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: 18px;
+        letter-spacing: 0.04em;
+        margin: 0 0 14px;
+        color: var(--text);
+      }
+      .toc ol {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+      .toc a {
+        text-decoration: none;
+        font-size: 13.5px;
+        color: var(--muted);
+        line-height: 1.4;
+        display: block;
+      }
+      .toc a:hover { color: var(--text); }
+      .doc { min-width: 0; max-width: 780px; }
+      .notice {
+        background: var(--surface);
+        border: 1px solid var(--border-strong);
+        padding: 20px 22px;
+        margin-bottom: 36px;
+        font-size: 14.5px;
+        color: var(--muted);
+      }
+      .notice strong { color: var(--text); }
+      section {
+        padding-bottom: 34px;
+        margin-bottom: 34px;
+        border-bottom: 1px solid var(--border);
+        scroll-margin-top: 90px;
+      }
+      section:last-of-type { border-bottom: none; margin-bottom: 0; }
+      section h2 {
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: 28px;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+        margin: 0 0 14px;
+        line-height: 1.15;
+      }
+      p { margin: 0 0 14px; color: #d6d6de; }
+      ul { margin: 0 0 16px; padding-left: 20px; color: #d6d6de; }
+      li { margin-bottom: 8px; }
+
+      /* Interactive Account Deletion Form */
+      .form-panel {
+        background: var(--surface);
+        border: 1px solid var(--border-strong);
+        padding: 28px;
+        margin-top: 18px;
+      }
+      .form-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+      }
+      .field {
+        display: flex;
+        flex-direction: column;
+        gap: 7px;
+      }
+      .field-full {
+        grid-column: 1 / -1;
+      }
+      .field label {
+        font-size: 13.5px;
+        font-weight: 600;
+        color: var(--text);
+      }
+      .req-tag {
+        color: var(--crimson-hover);
+        font-weight: 600;
+      }
+      .opt-tag {
+        color: var(--dim);
+        font-weight: 400;
+        font-size: 12.5px;
+      }
+      .field input,
+      .field select,
+      .field textarea {
+        width: 100%;
+        min-height: 46px;
+        background: #09090d;
+        border: 1px solid var(--border-strong);
+        color: var(--text);
+        font-family: inherit;
+        font-size: 15px;
+        padding: 10px 14px;
+        border-radius: 0;
+        transition: border-color 0.15s ease;
+      }
+      .field textarea {
+        min-height: 104px;
+        resize: vertical;
+        line-height: 1.55;
+      }
+      .field input::placeholder,
+      .field textarea::placeholder {
+        color: #626270;
+      }
+      .field input:focus,
+      .field select:focus,
+      .field textarea:focus {
+        border-color: var(--crimson);
+        outline: none;
+      }
+      .field input.is-invalid,
+      .field select.is-invalid,
+      .field textarea.is-invalid {
+        border-color: var(--error);
+      }
+      .field-hint {
+        font-size: 12.5px;
+        color: var(--muted);
+        line-height: 1.45;
+      }
+      .field-error {
+        font-size: 12.5px;
+        color: var(--error);
+        display: none;
+      }
+      .field-error.visible {
+        display: block;
+      }
+      .checkbox-row {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 16px;
+        background: #0b0b10;
+        border: 1px solid var(--border);
+        cursor: pointer;
+      }
+      .checkbox-row.is-invalid {
+        border-color: var(--error);
+      }
+      .checkbox-row input[type="checkbox"] {
+        width: 20px;
+        height: 20px;
+        margin: 2px 0 0;
+        flex-shrink: 0;
+        accent-color: var(--crimson);
+        cursor: pointer;
+      }
+      .checkbox-text {
+        font-size: 14px;
+        color: var(--text);
+        line-height: 1.5;
+      }
+      .privacy-note {
+        font-size: 13px;
+        color: var(--muted);
+        line-height: 1.55;
+        padding-top: 4px;
+      }
+      .submit-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        min-height: 50px;
+        padding: 12px 24px;
+        background: var(--crimson);
+        color: #fff;
+        border: none;
+        font-family: inherit;
+        font-size: 15px;
+        font-weight: 700;
+        letter-spacing: 0.03em;
+        cursor: pointer;
+        transition: background-color 0.15s ease, box-shadow 0.15s ease;
+      }
+      .submit-btn:hover {
+        background: var(--crimson-hover);
+        box-shadow: 0 0 22px rgba(200, 16, 46, 0.32);
+      }
+      .feedback-panel {
+        display: none;
+        margin-top: 22px;
+        background: #0b0b10;
+        border: 1px solid var(--crimson);
+        padding: 22px;
+      }
+      .feedback-panel.visible {
+        display: block;
+      }
+      .feedback-panel h3 {
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: 24px;
+        margin: 0 0 8px;
+        color: var(--text);
+        letter-spacing: 0.02em;
+      }
+      .feedback-panel p {
+        font-size: 14.5px;
+        color: #d6d6de;
+        margin-bottom: 14px;
+      }
+      .preview-message {
+        background: #070709;
+        border: 1px solid var(--border);
+        padding: 14px 16px;
+        margin: 14px 0 18px;
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 12.5px;
+        line-height: 1.6;
+        color: #e4e4ec;
+        white-space: pre-wrap;
+        word-break: break-word;
+        overflow-wrap: anywhere;
+      }
+
+      .steps-list {
+        list-style: none;
+        padding: 0;
+        margin: 20px 0 24px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .step-card {
+        display: grid;
+        grid-template-columns: 44px minmax(0, 1fr);
+        gap: 16px;
+        align-items: start;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        padding: 18px 20px;
+      }
+      .step-num {
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 1;
+        color: var(--crimson);
+        padding-top: 2px;
+      }
+      .step-title {
+        display: block;
+        font-weight: 600;
+        color: var(--text);
+        margin-bottom: 4px;
+      }
+      .step-desc {
+        margin: 0;
+        font-size: 14.5px;
+        color: #c5c5d0;
+      }
+      .action-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 14px;
+      }
+      .btn-primary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 46px;
+        padding: 10px 20px;
+        background: var(--crimson);
+        color: #fff;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 600;
+      }
+      .btn-primary:hover { background: var(--crimson-hover); color: #fff; }
+      .btn-secondary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 46px;
+        padding: 10px 20px;
+        border: 1px solid var(--border-strong);
+        background: var(--surface);
+        color: var(--text);
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 500;
+      }
+      .btn-secondary:hover { border-color: var(--text); color: #fff; }
+      .table-wrap { overflow-x: auto; margin: 18px 0; border: 1px solid var(--border); }
+      table { width: 100%; border-collapse: collapse; font-size: 14px; text-align: left; }
+      th, td { padding: 12px 14px; border-bottom: 1px solid var(--border); vertical-align: top; }
+      th { background: var(--surface); color: var(--text); font-weight: 600; }
+      td { color: #d6d6de; }
+      tr:last-child td { border-bottom: none; }
+      .contact-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 16px;
+        margin-top: 18px;
+      }
+      .contact-card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        padding: 18px;
+      }
+      .contact-card span { display: block; font-size: 12.5px; color: var(--dim); margin-bottom: 6px; }
+      .contact-card a, .contact-card strong {
+        font-size: 15px;
+        color: var(--text);
+        font-weight: 600;
+        overflow-wrap: anywhere;
+      }
+      .footer {
+        border-top: 1px solid var(--border);
+        background: #050507;
+        padding: 36px 24px;
+        font-size: 13.5px;
+        color: var(--dim);
+      }
+      .footer-inner {
+        max-width: 1180px;
+        margin: 0 auto;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+      .footer-links { display: flex; flex-wrap: wrap; gap: 20px; }
+      .footer-links a { color: var(--muted); text-decoration: none; }
+      .footer-links a:hover { color: var(--text); }
+      @media (max-width: 900px) {
+        .layout { grid-template-columns: 1fr; gap: 32px; padding-top: 32px; }
+        .toc { position: static; }
+        .nav { gap: 14px; font-size: 13px; }
+        .nav .hide-mobile { display: none; }
+      }
+      @media (max-width: 640px) {
+        .form-grid { grid-template-columns: 1fr; }
+        .form-panel { padding: 20px 18px; }
+      }
+      @media (max-width: 560px) {
+        .header-inner { padding: 0 16px; gap: 12px; }
+        .brand { font-size: 18px; gap: 8px; }
+        .nav .hide-xs { display: none; }
+        .nav .cta { padding: 7px 12px; font-size: 12.5px; }
+      }
+      @media (max-width: 520px) {
+        .step-card { grid-template-columns: 1fr; gap: 8px; }
+      }
+      @media print {
+        body { background: #fff; color: #111; }
+        .header, .toc, .footer, .action-row, .submit-btn { display: none; }
+        .hero { background: #fff; border-color: #ddd; padding: 0 0 20px; }
+        p, li, td, .step-desc { color: #222; }
+        .notice, .contact-card, .step-card, .form-panel, .feedback-panel { border-color: #ccc; background: #fff; color: #111; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-inner">
+        <a href="./" class="brand">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+            <rect width="32" height="32" fill="#0F0F13" stroke="#2A2A34" />
+            <path d="M8 9h16l-2.2 4H12v6h9.8l2.2 4H8V9z" fill="#F4F4F6" />
+            <rect x="15" y="14.2" width="9" height="3.6" fill="#C8102E" />
+          </svg>
+          CHIELSAM STUDIOS
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="./" class="hide-mobile">Home</a>
+          <a href="./#/about" class="hide-mobile">About Us</a>
+          <a href="./privacy-policy.html" class="hide-mobile">Privacy Policy</a>
+          <a href="./account-deletion.html" aria-current="page" class="hide-xs">Account Deletion</a>
+          <a href="./#/contact" class="cta">Contact Us</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="hero">
+      <div class="hero-inner">
+        <a href="./" class="back-link">&larr; Return to ChielSam Studios Main Website</a>
+        <p class="eyebrow">Google Play Account &amp; Data Deletion Disclosure · Publicly Accessible · No Login Required</p>
+        <h1>Account Deletion – BC</h1>
+        <p class="subtitle">
+          Official account deletion request form and data handling disclosure from
+          <strong>CHIELSAM STUDIOS</strong> for players of <strong>BC</strong>.
+        </p>
+        <div class="meta-strip">
+          <div>
+            <span class="meta-label">Developer / Publisher</span>
+            <span class="meta-value">CHIELSAM STUDIOS</span>
+          </div>
+          <div>
+            <span class="meta-label">Game Title</span>
+            <span class="meta-value">BC</span>
+          </div>
+          <div>
+            <span class="meta-label">WhatsApp Request Line</span>
+            <span class="meta-value">+2349069527141</span>
+          </div>
+          <div>
+            <span class="meta-label">Access Requirement</span>
+            <span class="meta-value">Public (No Login / App Install)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <main class="layout">
+      <aside class="toc" aria-label="Page contents">
+        <h2>Contents</h2>
+        <ol>
+          <li><a href="#deletion-request-form">01. Account Deletion Request Form</a></li>
+          <li><a href="#how-to-request">02. How to Request Account Deletion</a></li>
+          <li><a href="#data-deletion">03. Data Deleted &amp; Data Retention</a></li>
+          <li><a href="#guest-accounts">04. Guest Accounts</a></li>
+          <li><a href="#official-contact">05. Official Contact Methods</a></li>
+          <li><a href="#related-policies">06. Related Legal Documents</a></li>
+        </ol>
+      </aside>
+
+      <article class="doc">
+        <div class="notice">
+          <strong>Public Access &amp; Transparency Notice:</strong> You do not need to sign in,
+          use Google Sign-In, pay any fee, or install an application to use this form or review
+          these policies. Never enter passwords, OTPs, verification codes, or payment card details.
+        </div>
+
+        <section id="deletion-request-form">
+          <h2>01. Account Deletion Request</h2>
+          <p>
+            Complete the form below to prepare your official <strong>BC</strong> account deletion
+            request. When you press <strong>Submit Account Deletion Request</strong>, WhatsApp will
+            open with your request prefilled to ChielSam Studios (<code>+2349069527141</code>) so
+            you can review the details and send it directly.
+          </p>
+
+          <div class="form-panel">
+            <form id="bc-deletion-form" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="full-name">
+                    Full Name <span class="req-tag" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    id="full-name"
+                    name="fullName"
+                    type="text"
+                    autocomplete="name"
+                    required
+                    placeholder="Enter the name for your request"
+                  />
+                  <span id="error-full-name" class="field-error" role="alert"></span>
+                </div>
+
+                <div class="field">
+                  <label for="player-id">
+                    BC Player ID <span class="req-tag" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    id="player-id"
+                    name="playerId"
+                    type="text"
+                    autocomplete="off"
+                    required
+                    placeholder="Enter your unique BC Player ID"
+                  />
+                  <span class="field-hint">
+                    Found inside BC account or profile settings.
+                  </span>
+                  <span id="error-player-id" class="field-error" role="alert"></span>
+                </div>
+
+                <div class="field">
+                  <label for="account-type">
+                    Account Type <span class="req-tag" aria-hidden="true">*</span>
+                  </label>
+                  <select id="account-type" name="accountType" required>
+                    <option value="">Select account type</option>
+                    <option value="Google Sign-In account">Google Sign-In account</option>
+                    <option value="Guest account">Guest account</option>
+                  </select>
+                  <span id="error-account-type" class="field-error" role="alert"></span>
+                </div>
+
+                <div class="field">
+                  <label for="registered-email">
+                    Registered Email Address
+                    <span id="email-requirement-badge" class="opt-tag">(Optional for Guest, required for Google Sign-In)</span>
+                  </label>
+                  <input
+                    id="registered-email"
+                    name="registeredEmail"
+                    type="email"
+                    autocomplete="email"
+                    placeholder="name@example.com"
+                  />
+                  <span id="error-registered-email" class="field-error" role="alert"></span>
+                </div>
+
+                <div class="field field-full">
+                  <label for="deletion-reason">
+                    Reason for Deletion <span class="opt-tag">(Optional)</span>
+                  </label>
+                  <textarea
+                    id="deletion-reason"
+                    name="deletionReason"
+                    placeholder="Optional: let us know why you are requesting account deletion"
+                  ></textarea>
+                </div>
+
+                <div class="field field-full">
+                  <label id="confirm-label" class="checkbox-row" for="confirm-deletion">
+                    <input
+                      id="confirm-deletion"
+                      name="confirmDeletion"
+                      type="checkbox"
+                      required
+                    />
+                    <span class="checkbox-text">
+                      I confirm that I am requesting the deletion of my BC account and associated data.
+                    </span>
+                  </label>
+                  <span id="error-confirm-deletion" class="field-error" role="alert"></span>
+                </div>
+
+                <div class="field field-full privacy-note">
+                  <strong>Privacy &amp; Security Notice:</strong> The information entered above is
+                  used solely to verify your identity and process your BC account deletion request.
+                  It is not saved in browser storage or sent to any external server by this page—nothing
+                  is transmitted until you review and send the message yourself in WhatsApp. Do not
+                  enter passwords, Google account passwords, OTPs, or payment details.
+                </div>
+
+                <div class="field field-full">
+                  <button type="submit" class="submit-btn">
+                    Submit Account Deletion Request
+                  </button>
+                </div>
+              </div>
+            </form>
+
+            <div
+              id="submission-feedback"
+              class="feedback-panel"
+              role="status"
+              aria-live="polite"
+            >
+              <h3>WhatsApp Is Opening With Your Prepared Request</h3>
+              <p>
+                Your BC account deletion message has been formatted for review.
+                <strong>Your request is only submitted after you send the message inside WhatsApp</strong>—your
+                account has <strong>not</strong> been deleted automatically. Once received, ChielSam
+                Studios will verify your account details and process the deletion under our policy.
+              </p>
+
+              <pre id="prepared-message-preview" class="preview-message"></pre>
+
+              <div class="action-row">
+                <a
+                  id="whatsapp-fallback-link"
+                  class="btn-primary"
+                  href="https://wa.me/2349069527141"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Open WhatsApp With Prepared Message
+                </a>
+                <a class="btn-secondary" href="tel:+2349069527141">
+                  Call Studio: +234 906 952 7141
+                </a>
+                <a class="btn-secondary" href="./#/contact">
+                  Alternative Contact Page
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="how-to-request">
+          <h2>02. How to Request Account Deletion for BC</h2>
+          <p>
+            Follow these steps to request permanent deletion of your <strong>BC</strong> account and
+            associated personal data from ChielSam Studios:
+          </p>
+
+          <ol class="steps-list">
+            <li class="step-card">
+              <span class="step-num" aria-hidden="true">01</span>
+              <div>
+                <span class="step-title">Open BC</span>
+                <p class="step-desc">
+                  Launch the <strong>BC</strong> game on your device if you need to check or copy
+                  your account details.
+                </p>
+              </div>
+            </li>
+            <li class="step-card">
+              <span class="step-num" aria-hidden="true">02</span>
+              <div>
+                <span class="step-title">Identify the Account You Want Deleted</span>
+                <p class="step-desc">
+                  Locate the exact <strong>BC Player ID</strong> (and registered email if using Google
+                  Sign-In) associated with the account you wish to remove.
+                </p>
+              </div>
+            </li>
+            <li class="step-card">
+              <span class="step-num" aria-hidden="true">03</span>
+              <div>
+                <span class="step-title">Submit an Account Deletion Request via Official Contact</span>
+                <p class="step-desc">
+                  Complete the <a href="#deletion-request-form">request form above</a> to send your
+                  deletion request to our official WhatsApp line (<code>+2349069527141</code>), or
+                  contact us via our official telephone line (<code>09069527141</code> /
+                  <code>+234 906 952 7141</code>) or <a href="./#/contact">Contact Us</a> page.
+                </p>
+              </div>
+            </li>
+            <li class="step-card">
+              <span class="step-num" aria-hidden="true">04</span>
+              <div>
+                <span class="step-title">Include Your BC Account Identifier</span>
+                <p class="step-desc">
+                  Include your <strong>BC Player ID</strong>, account type, and confirmation that
+                  you are requesting deletion of your <strong>BC</strong> account and associated data.
+                </p>
+              </div>
+            </li>
+            <li class="step-card">
+              <span class="step-num" aria-hidden="true">05</span>
+              <div>
+                <span class="step-title">Verification &amp; Processing by the Developer</span>
+                <p class="step-desc">
+                  ChielSam Studios will verify your account ownership to prevent unauthorized
+                  deletion requests and process the deletion of your account and associated data.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <section id="data-deletion">
+          <h2>03. Data Deleted &amp; Data Retention</h2>
+          <p>
+            When your verified account deletion request for <strong>BC</strong> is processed, it
+            covers your <strong>BC</strong> user account and associated personal data, including
+            applicable profile information and associated game data linked to that account.
+          </p>
+          <p>
+            We do not falsely promise that every record is erased instantaneously in every
+            situation. Certain records may be retained temporarily only where necessary for
+            legitimate legal compliance, security, fraud prevention, or transaction-record purposes,
+            and only for the applicable retention period.
+          </p>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Data Category</th>
+                  <th>Handling Upon Verified Deletion Request</th>
+                  <th>Retention / Developer Confirmation Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>BC Account &amp; Profile Information</td>
+                  <td>Deleted once account ownership is verified and the request is processed.</td>
+                  <td><em>[Developer confirmation required: confirm exact profile fields and processing timeframe]</em></td>
+                </tr>
+                <tr>
+                  <td>Associated Game Data</td>
+                  <td>Gameplay progress, inventory, or server-stored game records linked to the BC account are deleted where applicable.</td>
+                  <td><em>[Developer confirmation required: confirm exact server-stored vs. device-local game data]</em></td>
+                </tr>
+                <tr>
+                  <td>Legal, Security, Fraud-Prevention &amp; Transaction Records</td>
+                  <td>May be retained separately only when strictly necessary for legal obligations, dispute resolution, anti-fraud enforcement, or financial/store transaction records.</td>
+                  <td><em>[Developer confirmation required: exact retention period not yet documented in studio Privacy Policy]</em></td>
+                </tr>
+                <tr>
+                  <td>Support Correspondence</td>
+                  <td>Deletion request messages are handled under the ChielSam Studios Privacy Policy.</td>
+                  <td><em>[Developer confirmation required: specify support record retention duration]</em></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p>
+            <em>
+              Note from Developer Documentation: Our studio <a href="./privacy-policy.html#retention">Privacy Policy</a>
+              currently marks fixed retention durations as pending studio definition. Before
+              submitting BC for store distribution, confirm the exact retention period (if any) for
+              security, fraud-prevention, and transaction records.
+            </em>
+          </p>
+        </section>
+
+        <section id="guest-accounts">
+          <h2>04. Guest Accounts</h2>
+          <p>
+            If you play <strong>BC</strong> using a <strong>Guest account</strong> rather than a
+            Google Sign-In account, you can select <strong>Guest account</strong> in the form above
+            (leaving Registered Email Address optional) or contact ChielSam Studios using our
+            published contact channels to request deletion of associated account data, where
+            applicable.
+          </p>
+          <p>
+            Please include your guest <strong>BC Player ID</strong> (if visible inside
+            <strong>BC</strong>) so we can identify any server-associated records. If data is stored
+            strictly on your device, uninstalling the game or clearing app storage from your Android
+            device settings also removes local device files.
+          </p>
+        </section>
+
+        <section id="official-contact">
+          <h2>05. Official Contact Methods</h2>
+          <p>
+            If WhatsApp is unavailable on your device or you prefer another channel, use any of the
+            published ChielSam Studios contact methods below:
+          </p>
+          <div class="contact-grid">
+            <div class="contact-card">
+              <span>Official WhatsApp Support</span>
+              <a href="https://wa.me/2349069527141" target="_blank" rel="noopener noreferrer">
+                https://wa.me/2349069527141 &rarr;
+              </a>
+            </div>
+            <div class="contact-card">
+              <span>Official Telephone (Local / International)</span>
+              <a href="tel:+2349069527141">09069527141 / +234 906 952 7141</a>
+            </div>
+            <div class="contact-card">
+              <span>Website Contact Page</span>
+              <a href="./#/contact">Open Contact Us Form &rarr;</a>
+            </div>
+            <div class="contact-card">
+              <span>Official Email (Pending Confirmation)</span>
+              <strong>[Insert Official Studio Email]</strong>
+            </div>
+          </div>
+        </section>
+
+        <section id="related-policies">
+          <h2>06. Related Legal Documents</h2>
+          <ul>
+            <li>
+              <a href="./privacy-policy.html">ChielSam Studios Privacy Policy</a> — general studio
+              privacy practices and contact disclosures.
+            </li>
+            <li>
+              <a href="./terms-of-service.html">ChielSam Studios Terms of Service</a> — terms
+              governing website and software use.
+            </li>
+            <li>
+              <a href="./">ChielSam Studios Official Website</a> — return to the corporate home
+              page.
+            </li>
+          </ul>
+        </section>
+      </article>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <span>&copy; CHIELSAM STUDIOS. All rights reserved.</span>
+        <div class="footer-links">
+          <a href="./">Home</a>
+          <a href="./#/about">About Us</a>
+          <a href="./#/announcements">Announcements</a>
+          <a href="./#/updates">Updates</a>
+          <a href="./#/events">Events</a>
+          <a href="./#/contact">Contact Us</a>
+          <a href="./privacy-policy.html">Privacy Policy</a>
+          <a href="./terms-of-service.html">Terms of Service</a>
+          <a href="./account-deletion.html">Account Deletion</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var WHATSAPP_BASE_URL = "https://wa.me/2349069527141";
+
+        var form = document.getElementById("bc-deletion-form");
+        var fullNameInput = document.getElementById("full-name");
+        var playerIdInput = document.getElementById("player-id");
+        var accountTypeSelect = document.getElementById("account-type");
+        var emailInput = document.getElementById("registered-email");
+        var emailBadge = document.getElementById("email-requirement-badge");
+        var reasonInput = document.getElementById("deletion-reason");
+        var confirmCheckbox = document.getElementById("confirm-deletion");
+        var confirmLabel = document.getElementById("confirm-label");
+
+        var feedbackPanel = document.getElementById("submission-feedback");
+        var messagePreview = document.getElementById("prepared-message-preview");
+        var fallbackLink = document.getElementById("whatsapp-fallback-link");
+
+        var errorEls = {
+          fullName: document.getElementById("error-full-name"),
+          playerId: document.getElementById("error-player-id"),
+          accountType: document.getElementById("error-account-type"),
+          registeredEmail: document.getElementById("error-registered-email"),
+          confirmDeletion: document.getElementById("error-confirm-deletion")
+        };
+
+        function setFieldError(inputEl, errorEl, message, wrapperEl) {
+          var targetClassEl = wrapperEl || inputEl;
+          if (message) {
+            errorEl.textContent = message;
+            errorEl.classList.add("visible");
+            if (targetClassEl) targetClassEl.classList.add("is-invalid");
+            if (inputEl) inputEl.setAttribute("aria-invalid", "true");
+          } else {
+            errorEl.textContent = "";
+            errorEl.classList.remove("visible");
+            if (targetClassEl) targetClassEl.classList.remove("is-invalid");
+            if (inputEl) inputEl.removeAttribute("aria-invalid");
+          }
+        }
+
+        function isValidEmail(value) {
+          return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+        }
+
+        function updateEmailRequirementUI() {
+          var type = accountTypeSelect.value;
+          if (type === "Google Sign-In account") {
+            emailInput.setAttribute("required", "required");
+            emailBadge.className = "req-tag";
+            emailBadge.textContent = "* (Required for Google Sign-In account)";
+          } else if (type === "Guest account") {
+            emailInput.removeAttribute("required");
+            emailBadge.className = "opt-tag";
+            emailBadge.textContent = "(Optional for Guest account)";
+          } else {
+            emailInput.removeAttribute("required");
+            emailBadge.className = "opt-tag";
+            emailBadge.textContent = "(Optional for Guest, required for Google Sign-In)";
+          }
+        }
+
+        accountTypeSelect.addEventListener("change", function () {
+          updateEmailRequirementUI();
+          setFieldError(accountTypeSelect, errorEls.accountType, "");
+          if (accountTypeSelect.value !== "Google Sign-In account") {
+            setFieldError(emailInput, errorEls.registeredEmail, "");
+          }
+        });
+
+        fullNameInput.addEventListener("input", function () {
+          if (fullNameInput.value.trim()) setFieldError(fullNameInput, errorEls.fullName, "");
+        });
+        playerIdInput.addEventListener("input", function () {
+          if (playerIdInput.value.trim()) setFieldError(playerIdInput, errorEls.playerId, "");
+        });
+        emailInput.addEventListener("input", function () {
+          setFieldError(emailInput, errorEls.registeredEmail, "");
+        });
+        confirmCheckbox.addEventListener("change", function () {
+          if (confirmCheckbox.checked) {
+            setFieldError(confirmCheckbox, errorEls.confirmDeletion, "", confirmLabel);
+          }
+        });
+
+        form.addEventListener("submit", function (event) {
+          event.preventDefault();
+
+          var fullName = fullNameInput.value.trim();
+          var playerId = playerIdInput.value.trim();
+          var accountType = accountTypeSelect.value;
+          var registeredEmail = emailInput.value.trim();
+          var deletionReason = reasonInput.value.trim();
+          var confirmed = confirmCheckbox.checked;
+
+          var firstInvalid = null;
+
+          if (!fullName) {
+            setFieldError(fullNameInput, errorEls.fullName, "Please enter your full name.");
+            firstInvalid = firstInvalid || fullNameInput;
+          } else {
+            setFieldError(fullNameInput, errorEls.fullName, "");
+          }
+
+          if (!playerId) {
+            setFieldError(playerIdInput, errorEls.playerId, "Please enter your BC Player ID.");
+            firstInvalid = firstInvalid || playerIdInput;
+          } else {
+            setFieldError(playerIdInput, errorEls.playerId, "");
+          }
+
+          if (!accountType) {
+            setFieldError(accountTypeSelect, errorEls.accountType, "Please select your BC account type.");
+            firstInvalid = firstInvalid || accountTypeSelect;
+          } else {
+            setFieldError(accountTypeSelect, errorEls.accountType, "");
+          }
+
+          if (accountType === "Google Sign-In account" && !registeredEmail) {
+            setFieldError(
+              emailInput,
+              errorEls.registeredEmail,
+              "Please enter the email address linked to your Google Sign-In account."
+            );
+            firstInvalid = firstInvalid || emailInput;
+          } else if (registeredEmail && !isValidEmail(registeredEmail)) {
+            setFieldError(
+              emailInput,
+              errorEls.registeredEmail,
+              "Please enter a valid email address."
+            );
+            firstInvalid = firstInvalid || emailInput;
+          } else {
+            setFieldError(emailInput, errorEls.registeredEmail, "");
+          }
+
+          if (!confirmed) {
+            setFieldError(
+              confirmCheckbox,
+              errorEls.confirmDeletion,
+              "Please check the confirmation box before submitting your request.",
+              confirmLabel
+            );
+            firstInvalid = firstInvalid || confirmCheckbox;
+          } else {
+            setFieldError(confirmCheckbox, errorEls.confirmDeletion, "", confirmLabel);
+          }
+
+          if (firstInvalid) {
+            feedbackPanel.classList.remove("visible");
+            firstInvalid.focus();
+            return;
+          }
+
+          var formattedMessage = [
+            "BC ACCOUNT DELETION REQUEST",
+            "",
+            "Full Name: " + fullName,
+            "BC Player ID: " + playerId,
+            "Account Type: " + accountType,
+            "Registered Email: " + (registeredEmail || "Not provided (Guest account)"),
+            "Reason for Deletion: " + (deletionReason || "Not provided"),
+            "",
+            "I confirm that I am requesting the deletion of my BC account and associated personal data.",
+            "Please verify my request and process it according to the ChielSam Studios account deletion policy."
+          ].join("\n");
+
+          var whatsappUrl = WHATSAPP_BASE_URL + "?text=" + encodeURIComponent(formattedMessage);
+
+          messagePreview.textContent = formattedMessage;
+          fallbackLink.href = whatsappUrl;
+          feedbackPanel.classList.add("visible");
+
+          var openedWindow = window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+          if (!openedWindow) {
+            fallbackLink.focus();
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>

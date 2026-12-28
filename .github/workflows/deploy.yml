@@ -45,6 +45,7 @@ jobs:
           test -f dist/index.html
           test -f dist/privacy-policy.html
           test -f dist/terms-of-service.html
+          test -f dist/account-deletion.html
           test -f dist/game-privacy-template.html
           test -f dist/404.html
           test -f dist/.nojekyll
