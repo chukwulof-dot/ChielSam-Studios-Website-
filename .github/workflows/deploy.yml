@@ -37,7 +37,7 @@ jobs:
 
       - name: Build production website
         env:
-          VITE_BASE_PATH: /chielsam-studios/
+          VITE_BASE_PATH: /ChielSam-Studios-Website-/
         run: npm run build
 
       - name: Verify required static outputs
