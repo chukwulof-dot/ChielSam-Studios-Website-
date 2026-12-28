@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Android Game Privacy Policy Template — CHIELSAM STUDIOS</title>
+    <meta
+      name="description"
+      content="Reusable configurable Privacy Policy template for individual Android games published by CHIELSAM STUDIOS."
+    />
+    <meta name="theme-color" content="#070709" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #070709;
+        --surface: #111116;
+        --border: #26262f;
+        --border-strong: #343440;
+        --text: #f4f4f6;
+        --muted: #a4a4b0;
+        --dim: #767684;
+        --crimson: #c8102e;
+      }
+      *, *::before, *::after { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.72;
+        font-size: 16px;
+      }
+      a { color: #f4f4f6; text-decoration-color: rgba(200, 16, 46, 0.7); text-underline-offset: 4px; }
+      a:hover { color: #ff6b81; }
+      .header {
+        position: sticky;
+        top: 0;
+        z-index: 40;
+        background: rgba(7, 7, 9, 0.92);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid var(--border);
+      }
+      .header-inner {
+        max-width: 1040px;
+        margin: 0 auto;
+        padding: 0 24px;
+        height: 64px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+      .brand {
+        font-family: "Barlow Condensed", sans-serif;
+        font-weight: 700;
+        font-size: 21px;
+        letter-spacing: 0.08em;
+        text-decoration: none;
+        color: var(--text);
+        white-space: nowrap;
+      }
+      .nav { display: flex; gap: 20px; font-size: 14px; align-items: center; }
+      .nav a { text-decoration: none; color: var(--muted); white-space: nowrap; }
+      .nav a:hover { color: var(--text); }
+      .container { max-width: 920px; margin: 0 auto; padding: 48px 24px 80px; }
+      .eyebrow { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
+      h1 {
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: clamp(2.2rem, 5vw, 3.5rem);
+        line-height: 1.04;
+        margin: 0 0 14px;
+      }
+      .notice {
+        background: var(--surface);
+        border: 1px solid var(--border-strong);
+        padding: 20px 22px;
+        margin: 26px 0 36px;
+        font-size: 14.5px;
+        color: var(--muted);
+      }
+      .notice strong { color: var(--text); }
+      .meta-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 14px;
+        padding: 18px 0;
+        border-top: 1px solid var(--border);
+        border-bottom: 1px solid var(--border);
+        font-size: 13px;
+      }
+      .meta-grid span { display: block; color: var(--dim); margin-bottom: 4px; }
+      .meta-grid code { font-family: "IBM Plex Mono", monospace; color: var(--text); }
+      section {
+        margin-top: 34px;
+        padding-bottom: 28px;
+        border-bottom: 1px solid var(--border);
+      }
+      section:last-of-type { border-bottom: none; }
+      h2 {
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: 26px;
+        margin: 0 0 12px;
+        letter-spacing: 0.02em;
+      }
+      p, li { color: #d6d6de; }
+      ul { padding-left: 20px; }
+      .builder-cta {
+        display: inline-block;
+        margin-top: 10px;
+        padding: 10px 18px;
+        background: var(--crimson);
+        color: #fff;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 14px;
+      }
+      .builder-cta:hover { background: #e01a3c; color: #fff; }
+      .table-wrap { overflow-x: auto; border: 1px solid var(--border); margin-top: 14px; }
+      table { width: 100%; border-collapse: collapse; font-size: 14px; text-align: left; }
+      th, td { padding: 12px 14px; border-bottom: 1px solid var(--border); }
+      th { background: var(--surface); color: var(--text); }
+      tr:last-child td { border-bottom: none; }
+      .footer {
+        border-top: 1px solid var(--border);
+        padding: 32px 24px;
+        font-size: 13.5px;
+        color: var(--dim);
+      }
+      .footer-inner {
+        max-width: 920px;
+        margin: 0 auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 14px;
+      }
+      @media (max-width: 640px) {
+        .nav .hide-sm { display: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-inner">
+        <a href="./" class="brand">CHIELSAM STUDIOS</a>
+        <nav class="nav" aria-label="Primary">
+          <a href="./" class="hide-sm">Home</a>
+          <a href="./privacy-policy.html">Studio Policy</a>
+          <a href="./terms-of-service.html">Terms</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <p class="eyebrow">Reusable Android Game Privacy Policy Template · Draft Configuration</p>
+      <h1 id="game-policy-heading">Privacy Policy — [Game Title]</h1>
+      <p style="color: var(--muted); max-width: 700px;">
+        Standalone template published by CHIELSAM STUDIOS for individual Android titles. Duplicate
+        this file to its own URL (for example, <code>/privacy/game-name.html</code>) and verify every
+        disclosure against the actual production build before submitting to Google Play.
+      </p>
+
+      <div class="meta-grid">
+        <div><span>Publisher / Developer</span><code>CHIELSAM STUDIOS</code></div>
+        <div><span>Application Name</span><code id="game-name-field">[Insert Game Title]</code></div>
+        <div><span>Android Package ID</span><code>[com.chielsamstudios.gamename]</code></div>
+        <div><span>Effective / Last Updated</span><code>[Insert Date]</code></div>
+      </div>
+
+      <div class="notice">
+        <strong>Important Notice Before Publishing:</strong> Never publish a blanket statement that
+        a game &ldquo;collects no data&rdquo; unless you have audited the entire build and every
+        bundled SDK (engine telemetry, ads, crash reporting, analytics, billing, or multiplayer).
+        <br />
+        <a href="./#/privacy-builder" class="builder-cta">Generate a Custom Game HTML Policy &rarr;</a>
+      </div>
+
+      <section>
+        <h2>1. Scope of This Policy</h2>
+        <p>
+          This Privacy Policy explains how <strong id="game-name-inline">[Insert Game Title]</strong>,
+          developed and published by CHIELSAM STUDIOS, handles information on Android devices. For
+          website-wide disclosures, see the main
+          <a href="./privacy-policy.html">ChielSam Studios Privacy Policy</a>.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. Data Collection &amp; Permissions Matrix (Configure Per Build)</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Feature / Data Category</th>
+                <th>Status (Replace)</th>
+                <th>Purpose / SDK Disclosure</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Device / Crash Diagnostics</td>
+                <td>[Yes / No]</td>
+                <td>[Specify crash reporting SDK or mark Not Used]</td>
+              </tr>
+              <tr>
+                <td>Gameplay Analytics</td>
+                <td>[Yes / No]</td>
+                <td>[Specify analytics provider &amp; events or mark Not Used]</td>
+              </tr>
+              <tr>
+                <td>Advertising / Advertising ID</td>
+                <td>[Yes / No]</td>
+                <td>[Specify ad network &amp; consent mechanism or mark Not Used]</td>
+              </tr>
+              <tr>
+                <td>User Accounts / Cloud Saves</td>
+                <td>[Yes / No]</td>
+                <td>[Specify login method &amp; stored profile fields or mark Not Used]</td>
+              </tr>
+              <tr>
+                <td>In-App Purchases / Billing</td>
+                <td>[Yes / No]</td>
+                <td>[Processed by Google Play Billing; specify receipts/history or mark Not Used]</td>
+              </tr>
+              <tr>
+                <td>Android Device Permissions</td>
+                <td>[List Exact Permissions]</td>
+                <td>[e.g. INTERNET, ACCESS_NETWORK_STATE, VIBRATE — list only declared permissions]</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2>3. How Information Is Used &amp; Shared</h2>
+        <p>
+          <em>[Configure per game build: state clearly whether data is used solely to run the game,
+          fix bugs, display ads, save progress, or process support requests, and list every third-party
+          recipient or SDK.]</em>
+        </p>
+      </section>
+
+      <section>
+        <h2>4. Data Retention &amp; Deletion Requests</h2>
+        <p>
+          <em>[Configure per game build: specify how long data is retained and how players can request
+          deletion of account or support data, including an in-app deletion step if accounts exist.]</em>
+        </p>
+      </section>
+
+      <section>
+        <h2>5. Children&rsquo;s Audience Disclosure</h2>
+        <p>
+          <em>[Configure accurately to match the Google Play Target Audience declaration: state the
+          intended age group and whether the game collects personal information from children or
+          restricts personalized advertising for younger players.]</em>
+        </p>
+      </section>
+
+      <section>
+        <h2>6. Developer Contact</h2>
+        <p>
+          <strong>CHIELSAM STUDIOS</strong><br />
+          Phone: <a href="tel:+2349069527141">09069527141 / +234 906 952 7141</a><br />
+          WhatsApp: <a href="https://wa.me/2349069527141" target="_blank" rel="noopener noreferrer">https://wa.me/2349069527141</a><br />
+          Support Email: <strong>[Insert Official Game Support Email]</strong>
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <span>&copy; CHIELSAM STUDIOS</span>
+        <span><a href="./privacy-policy.html">Studio Privacy Policy</a> · <a href="./terms-of-service.html">Terms of Service</a></span>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var params = new URLSearchParams(window.location.search);
+        var titleParam = params.get("title");
+        if (titleParam && titleParam.trim().length > 0 && titleParam.trim().length <= 80) {
+          var cleanTitle = titleParam.trim();
+          document.title = cleanTitle + " Privacy Policy (Template) — CHIELSAM STUDIOS";
+          var heading = document.getElementById("game-policy-heading");
+          var nameField = document.getElementById("game-name-field");
+          var nameInline = document.getElementById("game-name-inline");
+          if (heading) heading.textContent = "Privacy Policy — " + cleanTitle;
+          if (nameField) nameField.textContent = cleanTitle + " (Draft Template)";
+          if (nameInline) nameInline.textContent = cleanTitle;
+        }
+      })();
+    </script>
+  </body>
+</html>

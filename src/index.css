@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --color-obsidian: #070709;
+  --color-charcoal: #0f0f13;
+  --color-surface: #15151b;
+  --color-surface-elevated: #1b1b23;
+  --color-hairline: #26262f;
+  --color-hairline-strong: #343440;
+  --color-crimson: #c8102e;
+  --color-crimson-bright: #e01a3c;
+  --color-silver: #a4a4b0;
+  --color-silver-muted: #767684;
+  --color-ivory: #f4f4f6;
+}
+
+@layer base {
+  html {
+    background-color: #070709;
+    color: #f4f4f6;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #070709;
+    color: #f4f4f6;
+    min-height: 100vh;
+    overflow-x: clip;
+    letter-spacing: 0.005em;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  :focus-visible {
+    outline: 2px solid #c8102e;
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle crimson ambient lighting wash */
+.crimson-ambient {
+  background: radial-gradient(
+    ellipse 62% 48% at 50% 0%,
+    rgba(200, 16, 46, 0.16) 0%,
+    rgba(200, 16, 46, 0.04) 48%,
+    rgba(7, 7, 9, 0) 100%
+  );
+}
+
+.crimson-corner-glow {
+  background: radial-gradient(
+    circle at 82% 18%,
+    rgba(200, 16, 46, 0.18) 0%,
+    rgba(7, 7, 9, 0) 58%
+  );
+}
+
+.hero-scrim {
+  background:
+    linear-gradient(
+      to top,
+      #070709 0%,
+      rgba(7, 7, 9, 0.72) 28%,
+      rgba(7, 7, 9, 0.34) 58%,
+      rgba(7, 7, 9, 0.68) 100%
+    ),
+    linear-gradient(
+      to right,
+      rgba(7, 7, 9, 0.88) 0%,
+      rgba(7, 7, 9, 0.42) 52%,
+      rgba(7, 7, 9, 0.25) 100%
+    );
+}
+
+.card-image-scrim {
+  background: linear-gradient(
+    to top,
+    rgba(7, 7, 9, 0.94) 0%,
+    rgba(7, 7, 9, 0.56) 36%,
+    rgba(7, 7, 9, 0.08) 72%,
+    rgba(7, 7, 9, 0) 100%
+  );
+}
+
+/* Respect user motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Subtle horizontal scrollbar hide for filter bars on small mobile screens */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

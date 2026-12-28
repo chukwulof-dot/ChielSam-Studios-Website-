@@ -1,0 +1,6 @@
+{
+  "name": "CHIELSAM STUDIOS",
+  "description": "Official corporate website of CHIELSAM STUDIOS — We Create Worlds. You Experience Them. Official announcements, studio updates, events, contact channels, and public legal documents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
